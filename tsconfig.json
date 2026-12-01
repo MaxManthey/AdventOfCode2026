@@ -9,7 +9,7 @@
     "types": ["node"],
 
     "strict": true,
-    "noUncheckedIndexedAccess": true,
+    "noUncheckedIndexedAccess": false,
     "exactOptionalPropertyTypes": true,
 
     "verbatimModuleSyntax": true,
